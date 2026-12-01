@@ -1,0 +1,39 @@
+{
+  "dataset": "India Criminal Law Section Crosswalk (IPC↔BNS, CrPC↔BNSS, IEA↔BSA)",
+  "latest_fetched_at": "2026-12-01T16:48:44.493Z",
+  "effective_date": "2024-07-01",
+  "total_mappings": 1284,
+  "counts_by_pair": {
+    "ipc-bns": 533,
+    "crpc-bnss": 558,
+    "iea-bsa": 193
+  },
+  "attribution": "Bureau of Police Research and Development (BPR&D) / Central Academy for Police Training (CAPT) Bhopal, Ministry of Home Affairs, Government of India (bprd.mha.gov.in)",
+  "license": "BPR&D Copyright Policy (bprd.mha.gov.in/page/copyright_policy): free reproduction in any format or media without requiring specific permission, subject to accurate reproduction and prominent source acknowledgement.",
+  "sources": [
+    {
+      "pair": "ipc-bns",
+      "title": "Correspondence Table and Comparison Summary of BNS 2023 to IPC 1860",
+      "url": "https://bprd.mha.gov.in/uploads/pdf/COMPARISON%20SUMMARY%20BNS%20to%20IPC%20.pdf",
+      "bytes": 716640,
+      "sha256": "3ad875b6162deb9d6a722244c537b1ffa72ee20e025f08a32d272f2612cf9a25",
+      "last_modified": "Sat, 22 Jun 2024 08:25:42 GMT"
+    },
+    {
+      "pair": "crpc-bnss",
+      "title": "Correspondence Table and Comparison Summary of BNSS 2023 and CrPC 1973",
+      "url": "https://bprd.mha.gov.in/uploads/pdf/Comparison%20summary%20BNSS%20to%20CrPC.pdf",
+      "bytes": 674648,
+      "sha256": "aa3e49147cf88141a8471a614246270ab4730cd3a4099e06de7a69792d80d33b",
+      "last_modified": "Sat, 22 Jun 2024 08:25:42 GMT"
+    },
+    {
+      "pair": "iea-bsa",
+      "title": "Correspondence Table and Comparison Summary of BSA 2023 and IEA 1872",
+      "url": "https://bprd.mha.gov.in/uploads/pdf/Comparison%20Summary%20BSA%20to%20IEA.pdf",
+      "bytes": 403032,
+      "sha256": "7693f293acb11ae55d8787a27093c2daa23a08e1a1f5673770ac6486b7c58c87",
+      "last_modified": "Sat, 22 Jun 2024 08:25:42 GMT"
+    }
+  ]
+}
