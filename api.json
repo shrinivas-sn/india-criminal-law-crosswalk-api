@@ -1,0 +1,47 @@
+{
+  "manifest_version": 1,
+  "slug": "india-criminal-law-crosswalk",
+  "name": "India Criminal Law Crosswalk API",
+  "one_liner": "Free, keyless REST API providing bidirectional section crosswalks across IPC 1860 <-> BNS 2023, CrPC 1973 <-> BNSS 2023, and IEA 1872 <-> BSA 2023 from official BPR&D tables",
+  "category": "Government",
+  "repo": "https://github.com/shrinivas-sn/india-criminal-law-crosswalk-api",
+  "source": {
+    "name": "Bureau of Police Research and Development (BPR&D) / Central Academy for Police Training (CAPT) Bhopal, Ministry of Home Affairs, Government of India",
+    "url": "https://bprd.mha.gov.in/page/new_criminal_laws",
+    "license": "BPR&D Copyright Policy (bprd.mha.gov.in/page/copyright_policy): free reproduction in any format or media without requiring specific permission, subject to accurate reproduction and prominent source acknowledgement"
+  },
+  "not_provided": [
+    "Full statutory bare-act text of every section (only section headings, cross-references, and BPR&D comparison summaries are served)",
+    "Standalone list of repealed IPC/CrPC/IEA sections without a counterpart in BNS/BNSS/BSA (e.g. IPC 124A, 309, 377, 497), as BPR&D tables index from BNS/BNSS/BSA back to the prior codes",
+    "Judicial case law, sentencing calculators, state police notifications, or FIR legal advice"
+  ],
+  "stack": {
+    "runtime": "node22",
+    "backend": "express5",
+    "frontend": "react18-vite5",
+    "storage": "committed-json"
+  },
+  "deploy": {
+    "portal_url": "https://india-criminal-law-crosswalk-api.vercel.app",
+    "api_base_url": "https://india-criminal-law-crosswalk-api.vercel.app",
+    "health_path": "/health",
+    "warmup_path": "/v1/meta"
+  },
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/v1/codes", "base": "api", "kind": "api" },
+    { "path": "/v1/crosswalk?pair=ipc-bns&change=new&limit=10", "base": "api", "kind": "api" },
+    { "path": "/v1/crosswalk/iea-bsa?limit=10", "base": "api", "kind": "api" },
+    { "path": "/v1/lookup/ipc/420", "base": "api", "kind": "api" },
+    { "path": "/v1/meta", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
+  "submission": {
+    "terms": ["ipc bns crosswalk", "bnss crpc mapping", "bsa iea", "india criminal law api"],
+    "targets": []
+  }
+}

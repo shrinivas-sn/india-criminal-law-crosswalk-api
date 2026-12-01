@@ -1,7 +1,12 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import http from "node:http";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { createApp } from "../src/app.js";
+
+const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 
 function withServer(fn) {
   const { app } = createApp({ rateLimit: false, quiet: true });
@@ -142,4 +147,13 @@ test("GET /v1/meta and unknown /v1 routes behave per CONVENTIONS", async () => {
       assert.equal(j404.success, false);
     }
   });
+});
+
+test("DocsPage.jsx documents every API route from api.json", () => {
+  const manifest = JSON.parse(fs.readFileSync(path.join(projectRoot, "api.json"), "utf8"));
+  const docsSrc = fs.readFileSync(path.join(projectRoot, "frontend", "src", "pages", "DocsPage.jsx"), "utf8");
+  for (const r of manifest.routes.filter((x) => x.kind === "api")) {
+    const clean = r.path.split("?")[0].replace(/\/ipc\/420$/, "/:code/:section").replace(/\/iea-bsa$/, "/:pair");
+    assert.ok(docsSrc.includes(clean), `DocsPage.jsx missing route ${clean}`);
+  }
 });
