@@ -30,7 +30,7 @@ Build workflow: `executing-plans` + `test-driven-development`
 4. Run `npm run verify` until 0 failures and 0 SEO errors/warnings.
 
 ## Phase 4 — Quality Gates & Local Verification
-1. Run `real-data-gate.js`, `manifest.js validate`, `portal-routing-config` / `no-localhost-source` / `docs-route-parity` / `guide-claims` probes offline/locally.
+1. Run `real-data-gate.js`, `manifest.js validate`, `portal-routing-config` / source-URL / `docs-route-parity` / `guide-claims` probes offline/locally.
 2. Perform `no-ai-slop`, `no-ai-slop-writing`, security, and `prod-bug-auditor` style code audit; fix any findings and log in `DOCS/DECISIONS.md`.
 3. Start local production Express + `frontend/dist` server and verify HTTP protocol probes + Playwright desktop (`1280x800`) and mobile (`390x844`) layout/0px overflow/golden paths.
 4. Update `README.md`, `DOCS/DECISIONS.md`, `E:\OSC\api-projects\IDEA-LOG.md` (`prod-audit-passed`), and `E:\OSC\DOCS\STATUS.md` (without pushing `E:\OSC` or touching `public-apis`).

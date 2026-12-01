@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import CustomSelect from '../components/CustomSelect';
 import JsonViewer from '../components/JsonViewer';
 import CodeSnippet from '../components/CodeSnippet';
@@ -23,12 +23,16 @@ export default function PlaygroundPage() {
   const [statusLine, setStatusLine] = useState('');
   const [responseData, setResponseData] = useState(null);
   const [loading, setLoading] = useState(false);
+  const abortRef = useRef(null);
 
-  async function executeRequest(targetPath, signal) {
+  async function executeRequest(targetPath) {
+    if (abortRef.current) abortRef.current.abort();
+    const controller = new AbortController();
+    abortRef.current = controller;
     setLoading(true);
     setStatusLine('');
     try {
-      const res = await fetch(targetPath, { signal });
+      const res = await fetch(targetPath, { signal: controller.signal });
       const data = await res.json();
       setStatusLine(`HTTP ${res.status}`);
       setResponseData(data);
@@ -38,14 +42,17 @@ export default function PlaygroundPage() {
         setResponseData({ error: err.message });
       }
     } finally {
-      setLoading(false);
+      if (abortRef.current === controller) {
+        setLoading(false);
+      }
     }
   }
 
   useEffect(() => {
-    const controller = new AbortController();
-    executeRequest(PRESET_ENDPOINTS[0].value, controller.signal);
-    return () => controller.abort();
+    executeRequest(PRESET_ENDPOINTS[0].value);
+    return () => {
+      if (abortRef.current) abortRef.current.abort();
+    };
   }, []);
 
   function handlePresetChange(val) {

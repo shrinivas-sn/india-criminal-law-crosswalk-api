@@ -175,6 +175,9 @@ export class CrosswalkService {
     const changeRaw = singleParam(query.change, "change")?.toLowerCase();
     const sectionRaw = singleParam(query.section, "section");
     const qRaw = singleParam(query.q, "q");
+    if (qRaw && qRaw.length > 200) {
+      throw new ApiError(400, "INVALID_PARAM", "Query parameter 'q' must be 200 characters or fewer.");
+    }
     const limit = parseIntParam(query.limit, "limit", { min: 1, max: 100, defaultValue: 25 });
     const offset = parseIntParam(query.offset, "offset", { min: 0, max: 10000, defaultValue: 0 });
 

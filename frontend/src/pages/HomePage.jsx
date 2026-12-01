@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import CustomSelect from '../components/CustomSelect';
 import StatusBadge from '../components/StatusBadge';
@@ -53,17 +53,23 @@ export default function HomePage() {
   const [tableLoading, setTableLoading] = useState(false);
   const [tableError, setTableError] = useState('');
   const [selectedRow, setSelectedRow] = useState(snapshot.featured_mappings[1] || snapshot.initial_list[0]);
+  const lookupAbortRef = useRef(null);
 
-  async function runLookup(code, section, signal) {
+  async function runLookup(code, section) {
     const clean = section.trim();
     if (!clean) {
       setLookupError('Enter a section number such as 420, 302, 498A, or 103(1).');
       return;
     }
+    if (lookupAbortRef.current) lookupAbortRef.current.abort();
+    const controller = new AbortController();
+    lookupAbortRef.current = controller;
     setLookupLoading(true);
     setLookupError('');
     try {
-      const res = await fetch(`/v1/lookup/${encodeURIComponent(code)}/${encodeURIComponent(clean)}`, { signal });
+      const res = await fetch(`/v1/lookup/${encodeURIComponent(code)}/${encodeURIComponent(clean)}`, {
+        signal: controller.signal,
+      });
       const body = await res.json();
       if (!res.ok || !body.success) {
         setLookupResult(null);
@@ -79,14 +85,17 @@ export default function HomePage() {
         setLookupError('Lookup request failed. Verify the API server is reachable.');
       }
     } finally {
-      setLookupLoading(false);
+      if (lookupAbortRef.current === controller) {
+        setLookupLoading(false);
+      }
     }
   }
 
   useEffect(() => {
-    const controller = new AbortController();
-    runLookup('ipc', '420', controller.signal);
-    return () => controller.abort();
+    runLookup('ipc', '420');
+    return () => {
+      if (lookupAbortRef.current) lookupAbortRef.current.abort();
+    };
   }, []);
 
   useEffect(() => {
