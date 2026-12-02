@@ -24,6 +24,11 @@ export const PAGE_META = {
     description:
       'Live operational status, BPR&D CAPT Bhopal PDF SHA-256 checksums, mapping counts, and attribution details.',
   },
+  '/about': {
+    title: 'About India Criminal Law Crosswalk API — why it exists and who built it',
+    description:
+      'Why the India Criminal Law Crosswalk API exists, who built it, how BPR&D tables are parsed, and how to report issues.',
+  },
 };
 
 export const NOT_FOUND_META = {

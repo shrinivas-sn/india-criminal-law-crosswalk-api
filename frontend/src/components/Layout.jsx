@@ -1,14 +1,17 @@
 import { Link, NavLink } from 'react-router-dom';
+import identity from '../content/identity.json';
 
 const NAV_ITEMS = [
   { to: '/', label: 'Crosswalk', end: true },
   { to: '/playground', label: 'Playground' },
   { to: '/docs', label: 'Docs' },
   { to: '/guides', label: 'Guides' },
+  { to: '/about', label: 'About' },
   { to: '/status', label: 'Status' },
 ];
 
 export default function Layout({ children }) {
+  const { person, project } = identity;
   return (
     <div className="app-shell">
       <header className="site-header">
@@ -39,23 +42,42 @@ export default function Layout({ children }) {
 
       <footer className="site-footer">
         <div className="container footer-inner">
-          <div>
-            <p className="footer-title">India Criminal Law Section Crosswalk API</p>
-            <p className="footer-note">
-              Data sourced from official comparison tables by the Bureau of Police Research and Development (BPR&amp;D) /
-              Central Academy for Police Training (CAPT) Bhopal, Ministry of Home Affairs, Government of India (
-              <a href="https://bprd.mha.gov.in/page/new_criminal_laws" target="_blank" rel="noreferrer">
-                bprd.mha.gov.in
-              </a>
-              ). Code licensed under MIT.
-            </p>
-          </div>
-          <div className="footer-links">
-            <Link to="/docs">API Docs</Link>
-            <Link to="/guides">Guides</Link>
-            <Link to="/status">Status</Link>
-            <a href="/openapi.json">OpenAPI 3.1</a>
-            <a href="/llms.txt">llms.txt</a>
+          <div className="footer-grid">
+            <div className="footer-meta">
+              <p className="footer-builder">
+                Built and maintained by <a href={person.url}>{person.name}</a>
+              </p>
+              <p className="footer-note">
+                Data sourced from official comparison tables by the Bureau of Police Research and Development (BPR&amp;D) /
+                Central Academy for Police Training (CAPT) Bhopal, Ministry of Home Affairs, Government of India (
+                <a href="https://bprd.mha.gov.in/page/new_criminal_laws" target="_blank" rel="noopener noreferrer">
+                  bprd.mha.gov.in
+                </a>
+                ). Code licensed under MIT.
+              </p>
+            </div>
+            <nav className="footer-nav" aria-label="Footer navigation">
+              <p className="footer-nav-heading">Resources</p>
+              <ul className="footer-nav-list">
+                <li>
+                  <Link to="/about">About &amp; contact</Link>
+                </li>
+                <li>
+                  <Link to="/docs">API Docs</Link>
+                </li>
+                <li>
+                  <Link to="/guides">Guides</Link>
+                </li>
+                <li>
+                  <Link to="/status">Status</Link>
+                </li>
+                <li>
+                  <a href={project.repo} target="_blank" rel="noopener noreferrer">
+                    Source on GitHub
+                  </a>
+                </li>
+              </ul>
+            </nav>
           </div>
         </div>
       </footer>
