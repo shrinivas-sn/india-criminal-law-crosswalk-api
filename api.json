@@ -37,6 +37,9 @@
     { "path": "/v1/crosswalk?pair=ipc-bns&change=new&limit=10", "base": "api", "kind": "api" },
     { "path": "/v1/crosswalk/iea-bsa?limit=10", "base": "api", "kind": "api" },
     { "path": "/v1/lookup/ipc/420", "base": "api", "kind": "api" },
+    { "path": "/v1/lookup/bns/318", "base": "api", "kind": "api" },
+    { "path": "/v1/lookup/crpc/438", "base": "api", "kind": "api" },
+    { "path": "/v1/lookup/iea/65B", "base": "api", "kind": "api" },
     { "path": "/v1/meta", "base": "api", "kind": "api" },
     { "path": "/health", "base": "api", "kind": "api" }
   ],
