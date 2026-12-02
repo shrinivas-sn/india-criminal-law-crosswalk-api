@@ -45,6 +45,20 @@
   ],
   "submission": {
     "terms": ["ipc bns crosswalk", "bnss crpc mapping", "bsa iea", "india criminal law api"],
-    "targets": []
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "pr": 9774,
+        "row": {
+          "title": "India Criminal Law Crosswalk",
+          "url": "https://india-criminal-law-crosswalk-api.vercel.app/docs",
+          "description": "Bidirectional IPC/BNS, CrPC/BNSS, and IEA/BSA section crosswalk from official BPR&D tables",
+          "category": "Government",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
   }
 }
