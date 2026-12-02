@@ -27,3 +27,11 @@ Decisions for `india-criminal-law-crosswalk-api`. Written before the code that f
   - Headless Chrome Playwright (`1280x800` desktop & `390x844` mobile): `8/8` routes returned HTTP 200 with `0px` horizontal overflow, zero console/page errors, and working interactive lookup (`CrPC 438 -> BNSS 482`), table search (`electronic -> IEA 65B / BSA 63`), and Playground golden paths.
   - Pending owner actions: (1) create public GitHub repo & push, (2) deploy to Vercel & link production URL, (3) run `prod-site-auditor` against live URL, (4) submit `public-apis` PR if desired, and (5) set up `firecrawl-monitor` on `https://bprd.mha.gov.in/page/copyright_policy`.
 
+## 2026-12-02 — GitHub Repo, Vercel Deploy & Live Verification (Stage 5)
+
+- **GitHub & CI:** Created public repo `https://github.com/shrinivas-sn/india-criminal-law-crosswalk-api`, added `.github/workflows/ci.yml` (`9b91570`), updated `api.json` with all 4 documented `/v1/lookup/*` example routes (`965ec21`) so `docs-route-parity` passes, and verified GitHub Actions `ci.yml` (`46890125021`) **PASS**.
+- **Vercel Production (`bom1`):** Deployed via Vercel CLI (`dpl_Bb17tF4jt5LDJUZHKz3ynj2why3H`) to `https://india-criminal-law-crosswalk-api.vercel.app`.
+- **Live Verification:** `record-live.js` / `run-checks.js --stage production` **15/17 PASS** + `1` WARN (`no-localhost-source` in `DOCS/DECISIONS.md`; only `gsc-file` deferred awaiting owner Search Console HTML token), `verify-seo.mjs --live https://india-criminal-law-crosswalk-api.vercel.app` (`8` pages, `0 errors, 0 warnings`), and live `prod-site-auditor` HTTP probes (`200`, `CORS *`, `nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`, `Cache-Control: no-store` on `/health`, `400`/`404` JSON envelopes, real `404` on `/__audit_probe_404__`) **PASS**.
+- **Pre-PR Readiness Check:** `run-checks.js --stage pre-pr --target public-apis/public-apis` **7/8 PASS** (`row-shape` needs a `<=100`-char `submission.targets` row in `api.json` before opening a `public-apis` PR).
+- **Pending (owner-gated):** Search Console HTML verification (`gsc-file`), `firecrawl-monitor` watch on `https://bprd.mha.gov.in/page/copyright_policy`, and optional `public-apis` PR submission.
+
