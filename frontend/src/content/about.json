@@ -1,0 +1,12 @@
+{
+  "summary": "Why the India Criminal Law Crosswalk API exists: official IPC-BNS, CrPC-BNSS and IEA-BSA section mappings as JSON, who built it, and how to report issues.",
+  "problem": "From 1 July 2024 the Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam replaced the IPC, CrPC and Indian Evidence Act. Every old section reference in software, case files and study material now needs its new equivalent, and the official correspondence tables are PDFs.",
+  "whyBuilt": "I built this API so legal-tech tools, court and police software, and students can look up a section in either direction with one keyless request, using only the official BPR&D tables.",
+  "audiences": [
+    "Legal-tech and court-management developers",
+    "Law students and teachers",
+    "Police and public-sector software teams"
+  ],
+  "howMade": "Every mapping is extracted from the three Correspondence Table & Comparison Summary PDFs published by BPR&D / CAPT Bhopal, Ministry of Home Affairs. The API serves section headings and mappings, not the full text of the laws.",
+  "updated": "2026-12-02"
+}

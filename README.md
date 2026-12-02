@@ -34,3 +34,9 @@ npm start        # starts Express server serving frontend/dist + /v1/*
 Code: MIT (see [LICENSE](LICENSE)).
 Data: BPR&D Copyright Policy (`bprd.mha.gov.in/page/copyright_policy`): free reproduction in any format or media without requiring specific permission, subject to accurate reproduction and prominent source acknowledgement.
 Attribution: Bureau of Police Research and Development (BPR&D) / Central Academy for Police Training (CAPT) Bhopal, Ministry of Home Affairs, Government of India (`bprd.mha.gov.in`).
+
+<!-- identity:start -->
+## Built by
+
+Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](https://india-criminal-law-crosswalk-api.vercel.app/about).
+<!-- identity:end -->

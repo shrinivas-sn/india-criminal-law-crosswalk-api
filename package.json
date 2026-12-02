@@ -1,5 +1,6 @@
 {
   "name": "india-criminal-law-crosswalk-api",
+  "author": "Shrinivas Nemagoudar (https://www.shrinivasn.com/)",
   "version": "0.1.0",
   "private": true,
   "type": "module",
