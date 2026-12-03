@@ -683,6 +683,12 @@ h3 {
   margin-bottom: 10px;
 }
 
+.guide-header {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
 .guide-section {
   margin-top: 18px;
 }
