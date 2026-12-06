@@ -81,14 +81,6 @@ export default function DocsPage() {
           All endpoints are public, keyless, HTTPS-ready, and return JSON with <code>Access-Control-Allow-Origin: *</code>.
           Rate limit: <code>100 requests / 15 minutes / IP</code>.
         </p>
-        <div className="doc-links-bar">
-          <a href="/openapi.json" className="btn-secondary">
-            OpenAPI 3.1 Spec (/openapi.json)
-          </a>
-          <a href="/llms.txt" className="btn-secondary">
-            AI Index (/llms.txt)
-          </a>
-        </div>
       </section>
 
       <section className="card">
