@@ -58,6 +58,33 @@ const snapshot = {
 
 await fs.mkdir(path.dirname(outPath), { recursive: true });
 await fs.writeFile(outPath, `${JSON.stringify(snapshot, null, 2)}\n`);
+
+const converterQueries = [
+  ['ipc', '420'],
+  ['ipc', '302'],
+  ['ipc', '498A'],
+  ['ipc', '376'],
+  ['ipc', '375'],
+  ['crpc', '438'],
+  ['crpc', '154'],
+  ['crpc', '482'],
+  ['iea', '65B'],
+  ['iea', '24'],
+];
+
+const converterData = {
+  meta: {
+    attribution: snapshot.meta.attribution,
+    effective_date: snapshot.meta.effective_date,
+    latest_fetched_at: snapshot.meta.latest_fetched_at,
+  },
+  common_lookups: converterQueries.map(([code, section]) => service.lookup(code, section)),
+};
+
+await fs.writeFile(
+  path.join(frontendDir, 'src', 'generated', 'ipc-to-bns-converter.json'),
+  `${JSON.stringify(converterData, null, 2)}\n`,
+);
 console.log(
   `[snapshot] Wrote ${featuredMappings.length} featured mappings, ${codesInfo.codes.length} codes, ${service.records.length} total mappings.`,
 );

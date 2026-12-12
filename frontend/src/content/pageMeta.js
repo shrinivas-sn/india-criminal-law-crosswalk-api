@@ -9,6 +9,11 @@ export const PAGE_META = {
     description:
       'Endpoints, query parameters, bidirectional lookup rules, JSON response envelopes, and error codes for the India Criminal Law Crosswalk API.',
   },
+  '/ipc-to-bns-converter': {
+    title: 'IPC to BNS Converter — Free Online Section Lookup',
+    description:
+      'Convert any IPC section to BNS, CrPC to BNSS or IEA to BSA, and back, using official BPR&D tables. Free, no sign-up. Example: IPC 420 is BNS 318.',
+  },
   '/playground': {
     title: 'API Playground — India Criminal Law Crosswalk API',
     description:

@@ -18,6 +18,7 @@
     { "source": "/playground", "destination": "/playground/index.html" },
     { "source": "/status", "destination": "/status/index.html" },
     { "source": "/about", "destination": "/about/index.html" },
+    { "source": "/ipc-to-bns-converter", "destination": "/ipc-to-bns-converter/index.html" },
     { "source": "/guides", "destination": "/guides/index.html" },
     { "source": "/guides/:id", "destination": "/guides/:id/index.html" }
   ],

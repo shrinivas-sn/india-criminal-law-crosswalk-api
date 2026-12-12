@@ -159,6 +159,9 @@ export default function HomePage() {
             <strong>CrPC 1973 ↔ BNSS 2023</strong>, and <strong>IEA 1872 ↔ BSA 2023</strong> — parsed from
             official BPR&amp;D CAPT Bhopal comparison tables with change summaries and zero auth.
           </p>
+          <p>
+            <Link to="/ipc-to-bns-converter">IPC to BNS converter (and BNS to IPC, CrPC to BNSS, IEA to BSA)</Link>
+          </p>
           <div className="hero-actions">
             <Link to="/docs" className="btn-primary">
               Read API Docs

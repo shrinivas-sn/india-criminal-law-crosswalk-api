@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "attribution": "Bureau of Police Research and Development (BPR&D) / Central Academy for Police Training (CAPT) Bhopal, Ministry of Home Affairs, Government of India (bprd.mha.gov.in)",
+    "effective_date": "2024-07-01",
+    "latest_fetched_at": "2026-12-01T16:48:44.493Z"
+  },
+  "common_lookups": [
+    {
+      "code": "ipc",
+      "code_name": "Indian Penal Code, 1860",
+      "section": "420",
+      "normalized_section": "420",
+      "pair": "ipc-bns",
+      "counterpart_code": "bns",
+      "counterpart_name": "Bharatiya Nyaya Sanhita, 2023",
+      "mappings": [
+        {
+          "id": "ipc-bns-0449",
+          "pair": "ipc-bns",
+          "old_code": "ipc",
+          "new_code": "bns",
+          "old_section": "420",
+          "new_section": "318 (4)",
+          "old_section_refs": [
+            "420"
+          ],
+          "new_section_refs": [
+            "318(4)"
+          ],
+          "old_base_sections": [
+            "420"
+          ],
+          "new_base_sections": [
+            "318"
+          ],
+          "subject": "Cheating and dishonestly inducing delivery of property.",
+          "summary": "IPC section is included as a sub-section in BNS sans heading.",
+          "change_type": "modified",
+          "page": 32
+        }
+      ]
+    },
+    {
+      "code": "ipc",
+      "code_name": "Indian Penal Code, 1860",
+      "section": "302",
+      "normalized_section": "302",
+      "pair": "ipc-bns",
+      "counterpart_code": "bns",
+      "counterpart_name": "Bharatiya Nyaya Sanhita, 2023",
+      "mappings": [
+        {
+          "id": "ipc-bns-0166",
+          "pair": "ipc-bns",
+          "old_code": "ipc",
+          "new_code": "bns",
+          "old_section": "302",
+          "new_section": "103 (1)",
+          "old_section_refs": [
+            "302"
+          ],
+          "new_section_refs": [
+            "103(1)"
+          ],
+          "old_base_sections": [
+            "302"
+          ],
+          "new_base_sections": [
+            "103"
+          ],
+          "subject": "Punishment for murder.",
+          "summary": "No Change, except IPC section is included as subsection in BNS.",
+          "change_type": "modified",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "code": "ipc",
+      "code_name": "Indian Penal Code, 1860",
+      "section": "498A",
+      "normalized_section": "498A",
+      "pair": "ipc-bns",
+      "counterpart_code": "bns",
+      "counterpart_name": "Bharatiya Nyaya Sanhita, 2023",
+      "mappings": [
+        {
+          "id": "ipc-bns-0148",
+          "pair": "ipc-bns",
+          "old_code": "ipc",
+          "new_code": "bns",
+          "old_section": "498A",
+          "new_section": "85",
+          "old_section_refs": [
+            "498A"
+          ],
+          "new_section_refs": [
+            "85"
+          ],
+          "old_base_sections": [
+            "498A"
+          ],
+          "new_base_sections": [
+            "85"
+          ],
+          "subject": "Husband or relative of husband of a woman subjecting her to cruelty.",
+          "summary": "No change.",
+          "change_type": "unchanged",
+          "page": 10
+        },
+        {
+          "id": "ipc-bns-0149",
+          "pair": "ipc-bns",
+          "old_code": "ipc",
+          "new_code": "bns",
+          "old_section": "498A Explanat ion",
+          "new_section": "86",
+          "old_section_refs": [
+            "498A"
+          ],
+          "new_section_refs": [
+            "86"
+          ],
+          "old_base_sections": [
+            "498A"
+          ],
+          "new_base_sections": [
+            "86"
+          ],
+          "subject": "Cruelty defined.",
+          "summary": "IPC Section 498A has been bifurcated into Sections 85 and 86. The IPC explanation part has been provided in Section 86 BNS under the heading Cruelty defined.",
+          "change_type": "split",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "code": "ipc",
+      "code_name": "Indian Penal Code, 1860",
+      "section": "376",
+      "normalized_section": "376",
+      "pair": "ipc-bns",
+      "counterpart_code": "bns",
+      "counterpart_name": "Bharatiya Nyaya Sanhita, 2023",
+      "mappings": [
+        {
+          "id": "ipc-bns-0124",
+          "pair": "ipc-bns",
+          "old_code": "ipc",
+          "new_code": "bns",
+          "old_section": "376(1) & 376(2)",
+          "new_section": "64",
+          "old_section_refs": [
+            "376(1)",
+            "376(2)"
+          ],
+          "new_section_refs": [
+            "64"
+          ],
+          "old_base_sections": [
+            "376"
+          ],
+          "new_base_sections": [
+            "64"
+          ],
+          "subject": "Punishment for rape.",
+          "summary": "Word “military” is replaced with “army”.",
+          "change_type": "merged",
+          "page": 8
+        },
+        {
+          "id": "ipc-bns-0125",
+          "pair": "ipc-bns",
+          "old_code": "ipc",
+          "new_code": "bns",
+          "old_section": "376(3)",
+          "new_section": "65(1)",
+          "old_section_refs": [
+            "376(3)"
+          ],
+          "new_section_refs": [
+            "65(1)"
+          ],
+          "old_base_sections": [
+            "376"
+          ],
+          "new_base_sections": [
+            "65"
+          ],
+          "subject": "Punishment for rape in certain cases- rape on a woman under sixteen years.",
+          "summary": "No change.",
+          "change_type": "unchanged",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "code": "ipc",
+      "code_name": "Indian Penal Code, 1860",
+      "section": "375",
+      "normalized_section": "375",
+      "pair": "ipc-bns",
+      "counterpart_code": "bns",
+      "counterpart_name": "Bharatiya Nyaya Sanhita, 2023",
+      "mappings": [
+        {
+          "id": "ipc-bns-0123",
+          "pair": "ipc-bns",
+          "old_code": "ipc",
+          "new_code": "bns",
+          "old_section": "375",
+          "new_section": "63",
+          "old_section_refs": [
+            "375"
+          ],
+          "new_section_refs": [
+            "63"
+          ],
+          "old_base_sections": [
+            "375"
+          ],
+          "new_base_sections": [
+            "63"
+          ],
+          "subject": "Rape definition.",
+          "summary": "Age of Consent: 15 years is replaced by 18 years in BNS. Exception 2 of Section 63 states that “sexual intercourse or acts by a man with his wife, the wife not being under 18 years of age, is not rape”.",
+          "change_type": "modified",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "code": "crpc",
+      "code_name": "Code of Criminal Procedure, 1973",
+      "section": "438",
+      "normalized_section": "438",
+      "pair": "crpc-bnss",
+      "counterpart_code": "bnss",
+      "counterpart_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "mappings": [
+        {
+          "id": "crpc-bnss-0509",
+          "pair": "crpc-bnss",
+          "old_code": "crpc",
+          "new_code": "bnss",
+          "old_section": "438",
+          "new_section": "482",
+          "old_section_refs": [
+            "438"
+          ],
+          "new_section_refs": [
+            "482"
+          ],
+          "old_base_sections": [
+            "438"
+          ],
+          "new_base_sections": [
+            "482"
+          ],
+          "subject": "Direction for grant of bail to person apprehending arrest.",
+          "summary": "No change.",
+          "change_type": "unchanged",
+          "page": 35
+        }
+      ]
+    },
+    {
+      "code": "crpc",
+      "code_name": "Code of Criminal Procedure, 1973",
+      "section": "154",
+      "normalized_section": "154",
+      "pair": "crpc-bnss",
+      "counterpart_code": "bnss",
+      "counterpart_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "mappings": [
+        {
+          "id": "crpc-bnss-0200",
+          "pair": "crpc-bnss",
+          "old_code": "crpc",
+          "new_code": "bnss",
+          "old_section": "154",
+          "new_section": "173",
+          "old_section_refs": [
+            "154"
+          ],
+          "new_section_refs": [
+            "173"
+          ],
+          "old_base_sections": [
+            "154"
+          ],
+          "new_base_sections": [
+            "173"
+          ],
+          "subject": "Information in cognizable cases.",
+          "summary": "By adding the words \"irrespective of the area where the offence is committed”, the scope is expanded to lodge an FIR. This corresponds to the concept of ‘zero FIR’By adding the word \"by electronic communication,\" thereby it is made contemporary. Clause (ii) is added in subsection (1); this is known as eFIR.Subsection (3) is newly added regarding preliminary inquiry to ascertain whether there exists a prima facie case and proceed for investigation on the prima facie case for the cognizable offences which are made punishable for three years or more but less than seven years\".In subsection (4), the words \"failing which such aggrieved person may make an application to the Magistrate.\" are added.",
+          "change_type": "modified",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "code": "crpc",
+      "code_name": "Code of Criminal Procedure, 1973",
+      "section": "482",
+      "normalized_section": "482",
+      "pair": "crpc-bnss",
+      "counterpart_code": "bnss",
+      "counterpart_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "mappings": [
+        {
+          "id": "crpc-bnss-0555",
+          "pair": "crpc-bnss",
+          "old_code": "crpc",
+          "new_code": "bnss",
+          "old_section": "482",
+          "new_section": "528",
+          "old_section_refs": [
+            "482"
+          ],
+          "new_section_refs": [
+            "528"
+          ],
+          "old_base_sections": [
+            "482"
+          ],
+          "new_base_sections": [
+            "528"
+          ],
+          "subject": "Saving of inherent powers of High Court.",
+          "summary": "Ditto. (No change.)",
+          "change_type": "unchanged",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "code": "iea",
+      "code_name": "Indian Evidence Act, 1872",
+      "section": "65B",
+      "normalized_section": "65B",
+      "pair": "iea-bsa",
+      "counterpart_code": "bsa",
+      "counterpart_name": "Bharatiya Sakshya Adhiniyam, 2023",
+      "mappings": [
+        {
+          "id": "iea-bsa-0082",
+          "pair": "iea-bsa",
+          "old_code": "iea",
+          "new_code": "bsa",
+          "old_section": "65B",
+          "new_section": "63",
+          "old_section_refs": [
+            "65B"
+          ],
+          "new_section_refs": [
+            "63"
+          ],
+          "old_base_sections": [
+            "65B"
+          ],
+          "new_base_sections": [
+            "63"
+          ],
+          "subject": "Admissibility of electronic records.",
+          "summary": "Words \"or semiconductor memory\" \"or any communication device or otherwise stored, recorded, or copied in any electronic form\" is added in subsection (1). Words \"communication device\", \"create\" are added in subsection (2). In subsection (3), the word \"computer\" is replaced by \"by means of one or more computers or communication devices,\" and new clauses (a) to (e) are added newly. In subsection (4), the words \"that is to say\" are replaced by \"shall be submitted along with the electronic record at each instance where it is being submitted for admission, namely:\". The words \"or a communication device referred to in clauses (a) to (e) of sub-section (3)\" are added to clause (b) of subsection (4), and in clause (c), the words \"person occupying a responsible official position in relation to the operation of the relevant device or the management of the relevant activities\" are replaced by \"person in charge of the computer or communication device or the management of the relevant activities\". The words \"and an expert\" and \"in the certificate specified in the schedule\" are added. Clause (b) of subsection (5) of IEA is excluded and now (c) corresponds to (b), where words \"communication device\" and \"or by other electronic means as referred to in clauses (a) to (e) of sub- section (3)\". are added.",
+          "change_type": "modified",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "code": "iea",
+      "code_name": "Indian Evidence Act, 1872",
+      "section": "24",
+      "normalized_section": "24",
+      "pair": "iea-bsa",
+      "counterpart_code": "bsa",
+      "counterpart_name": "Bharatiya Sakshya Adhiniyam, 2023",
+      "mappings": [
+        {
+          "id": "iea-bsa-0035",
+          "pair": "iea-bsa",
+          "old_code": "iea",
+          "new_code": "bsa",
+          "old_section": "24",
+          "new_section": "22(1)",
+          "old_section_refs": [
+            "24"
+          ],
+          "new_section_refs": [
+            "22(1)"
+          ],
+          "old_base_sections": [
+            "24"
+          ],
+          "new_base_sections": [
+            "22"
+          ],
+          "subject": "Confession caused by inducement, threat, coercion or promise, when irrelevant in criminal proceeding.",
+          "summary": "The word \"coercion\" is added. Section 28 IEA and Section 29 IEA are given as provisos to Section 22 of the BSA. Heading is dropped as sections are included as provisos.",
+          "change_type": "modified",
+          "page": 3
+        }
+      ]
+    }
+  ]
+}
