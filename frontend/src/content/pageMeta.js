@@ -14,6 +14,11 @@ export const PAGE_META = {
     description:
       'Convert any IPC section to BNS, CrPC to BNSS or IEA to BSA, and back, using official BPR&D tables. Free, no sign-up. Example: IPC 420 is BNS 318.',
   },
+  '/ipc-to-bns-chart': {
+    title: 'IPC to BNS Chart — Full Comparison Table (BPR&D)',
+    description:
+      'Full IPC to BNS comparison chart from official BPR&D tables, plus CrPC to BNSS and IEA to BSA. Filter by section number or heading. Free.',
+  },
   '/playground': {
     title: 'API Playground — India Criminal Law Crosswalk API',
     description:

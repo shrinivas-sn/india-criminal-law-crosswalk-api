@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "attribution": "Bureau of Police Research and Development (BPR&D) / Central Academy for Police Training (CAPT) Bhopal, Ministry of Home Affairs, Government of India (bprd.mha.gov.in)",
+    "effective_date": "2024-07-01",
+    "latest_fetched_at": "2026-12-01T16:48:44.493Z"
+  },
+  "pairs": [
+    {
+      "pair": "ipc-bns",
+      "old_code": "ipc",
+      "new_code": "bns",
+      "label": "IPC 1860 ↔ BNS 2023",
+      "mapped_rows": 533
+    },
+    {
+      "pair": "crpc-bnss",
+      "old_code": "crpc",
+      "new_code": "bnss",
+      "label": "CrPC 1973 ↔ BNSS 2023",
+      "mapped_rows": 558
+    },
+    {
+      "pair": "iea-bsa",
+      "old_code": "iea",
+      "new_code": "bsa",
+      "label": "IEA 1872 ↔ BSA 2023",
+      "mapped_rows": 193
+    }
+  ],
+  "records_by_pair": {
+    "undefined": []
+  }
+}

@@ -161,6 +161,8 @@ export default function HomePage() {
           </p>
           <p>
             <Link to="/ipc-to-bns-converter">IPC to BNS converter (and BNS to IPC, CrPC to BNSS, IEA to BSA)</Link>
+            {' · '}
+            <Link to="/ipc-to-bns-chart">IPC to BNS, CrPC to BNSS and IEA to BSA comparison chart</Link>
           </p>
           <div className="hero-actions">
             <Link to="/docs" className="btn-primary">

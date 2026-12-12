@@ -51,6 +51,7 @@ try {
     { route: '/', file: path.join(distDir, 'index.html'), includeWebApi: true },
     { route: '/docs', file: path.join(distDir, 'docs', 'index.html'), includeWebApi: true, breadcrumbLabel: 'API Documentation' },
     { route: '/ipc-to-bns-converter', file: path.join(distDir, 'ipc-to-bns-converter', 'index.html'), breadcrumbLabel: 'IPC to BNS Converter' },
+    { route: '/ipc-to-bns-chart', file: path.join(distDir, 'ipc-to-bns-chart', 'index.html'), breadcrumbLabel: 'IPC to BNS Chart' },
     { route: '/playground', file: path.join(distDir, 'playground', 'index.html'), breadcrumbLabel: 'API Playground' },
     { route: '/guides', file: path.join(distDir, 'guides', 'index.html'), breadcrumbLabel: 'Guides' },
     { route: '/status', file: path.join(distDir, 'status', 'index.html'), breadcrumbLabel: 'Status' },

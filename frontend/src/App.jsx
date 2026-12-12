@@ -4,6 +4,7 @@ import Layout from './components/Layout';
 import HomePage from './pages/HomePage';
 import DocsPage from './pages/DocsPage';
 import ConverterPage from './pages/ConverterPage';
+import ChartPage from './pages/ChartPage';
 import PlaygroundPage from './pages/PlaygroundPage';
 import GuidesIndexPage from './pages/GuidesIndexPage';
 import GuideDetailPage from './pages/GuideDetailPage';
@@ -19,6 +20,7 @@ export function AppContent() {
           <Route path="/" element={<HomePage />} />
           <Route path="/docs" element={<DocsPage />} />
           <Route path="/ipc-to-bns-converter" element={<ConverterPage />} />
+          <Route path="/ipc-to-bns-chart" element={<ChartPage />} />
           <Route path="/playground" element={<PlaygroundPage />} />
           <Route path="/guides" element={<GuidesIndexPage />} />
           <Route path="/guides/:id" element={<GuideDetailPage />} />
