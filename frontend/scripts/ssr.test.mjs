@@ -167,6 +167,7 @@ test('SSR renders /about with required sections, mailto links, and footer byline
     assert.ok(aboutHtml.includes(heading), `/about missing heading "${heading}"`);
   }
   assert.ok(aboutHtml.includes('id="contact"'), '/about missing id="contact"');
+  assert.ok(aboutHtml.includes('id="more-apis"'), '/about missing id="more-apis"');
   for (const cat of identity.contact.categories) {
     assert.ok(aboutHtml.includes(cat.label), `/about missing topic "${cat.label}"`);
   }
