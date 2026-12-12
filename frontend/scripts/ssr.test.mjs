@@ -71,7 +71,7 @@ const plain = (html) =>
 
 test('SSR renders every primary route cleanly with one h1 and real snapshot counts', () => {
   const checks = [
-    { route: '/', expected: 'India Criminal Law Section Crosswalk' },
+    { route: '/', expected: 'IPC to BNS, CrPC to BNSS and IEA to BSA API' },
     { route: '/docs', expected: 'API Documentation' },
     { route: '/playground', expected: 'Interactive API Playground' },
     { route: '/guides', expected: 'Criminal Law Crosswalk Guides' },

@@ -1,8 +1,8 @@
 export const PAGE_META = {
   '/': {
-    title: 'India Criminal Law Crosswalk API: IPC↔BNS & BNSS',
+    title: 'IPC to BNS, CrPC to BNSS API — Free, No API Key',
     description:
-      'Free, keyless REST API for bidirectional section crosswalks across IPC↔BNS, CrPC↔BNSS, and IEA↔BSA (2023) from official BPR&D tables.',
+      'Free API that converts IPC to BNS, CrPC to BNSS and IEA to BSA section numbers both ways, from official BPR&D tables. No API key, JSON.',
   },
   '/docs': {
     title: 'API Documentation — India Criminal Law Crosswalk API',

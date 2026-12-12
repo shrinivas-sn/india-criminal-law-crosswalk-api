@@ -153,7 +153,7 @@ export default function HomePage() {
       <section className="hero-panel">
         <div className="hero-copy">
           <p className="eyebrow">Keyless Statutory Crosswalk API · Effective 1 July 2024</p>
-          <h1>India Criminal Law Section Crosswalk</h1>
+          <h1>IPC to BNS, CrPC to BNSS and IEA to BSA API</h1>
           <p className="lead">
             Bidirectional lookup across <strong>IPC 1860 ↔ BNS 2023</strong>,{' '}
             <strong>CrPC 1973 ↔ BNSS 2023</strong>, and <strong>IEA 1872 ↔ BSA 2023</strong> — parsed from
