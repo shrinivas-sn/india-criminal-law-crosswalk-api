@@ -1,3 +1,4 @@
+import RelatedApis from './RelatedApis';
 import { Link, NavLink } from 'react-router-dom';
 import identity from '../content/identity.json';
 
@@ -40,6 +41,7 @@ export default function Layout({ children }) {
 
       <main className="container main-content">{children}</main>
 
+      <RelatedApis />
       <footer className="site-footer">
         <div className="container footer-inner">
           <div className="footer-grid">
