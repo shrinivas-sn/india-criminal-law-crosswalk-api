@@ -48,7 +48,7 @@
     "targets": [
       {
         "repo": "public-apis/public-apis",
-        "pr": 9774,
+        "pr": null,
         "row": {
           "title": "India Criminal Law Crosswalk",
           "url": "https://india-criminal-law-crosswalk-api.vercel.app/docs",
