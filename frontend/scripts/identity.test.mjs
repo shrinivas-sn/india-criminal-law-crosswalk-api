@@ -76,7 +76,7 @@ test('buildWebApiGraph links WebAPI provider to Person @id and buildAboutPageGra
   const aboutGraph = buildAboutPageGraph({
     identity: FIXTURE_IDENTITY,
     about: FIXTURE_ABOUT,
-    title: 'About Demo API — why it exists and who built it',
+    title: 'About Demo API — who built it and why',
   });
   const aboutPage = aboutGraph['@graph'].find((n) => n['@type'] === 'AboutPage');
   assert.equal(aboutPage.url, 'https://demo.example.com/about');

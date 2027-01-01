@@ -60,7 +60,7 @@ try {
       file: path.join(distDir, 'about', 'index.html'),
       breadcrumbLabel: 'About',
       aboutGraph: true,
-      title: `About ${identity.project.name} — why it exists and who built it`,
+      title: `About ${identity.project.name} — who built it and why`,
       description: about.summary,
     },
   ].map((page) => ({ ...page, ...(PAGE_META[page.route] || {}) }));
