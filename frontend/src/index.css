@@ -842,3 +842,6 @@ h3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* Tap targets: at least 28px high on phones. */
+.btn-copy { min-height: 28px; }
